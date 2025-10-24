@@ -1,0 +1,17 @@
+Program
+  FunctionDef main()
+    Block
+      Decl int a
+      Decl int b
+      Assign a = <expr>
+      Assign b = <expr>
+      If(<cond>)
+        Block
+          Print(<expr>)
+      Else:
+        Block
+          Print(<expr>)
+      While(<cond>)
+        Block
+          Assign b = <expr>
+      Return <expr>
